@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/nikola/orion/build",
+  "command": "/usr/bin/gcc -g -o CMakeFiles/ide_indexing.dir/src/boot.asm.o -c /home/nikola/orion/src/boot.asm",
+  "file": "/home/nikola/orion/src/boot.asm",
+  "output": "CMakeFiles/ide_indexing.dir/src/boot.asm.o"
+},
+{
+  "directory": "/home/nikola/orion/build",
+  "command": "/usr/bin/gcc -ffreestanding -nostdlib -m32 -fno-pic -fno-stack-protector -Wall -g -std=gnu11 -o CMakeFiles/ide_indexing.dir/src/kernel.c.o -c /home/nikola/orion/src/kernel.c",
+  "file": "/home/nikola/orion/src/kernel.c",
+  "output": "CMakeFiles/ide_indexing.dir/src/kernel.c.o"
+}
+]

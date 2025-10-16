@@ -1,0 +1,5 @@
+/home/nikola/orion/build/CMakeFiles/orion.dir
+/home/nikola/orion/build/CMakeFiles/run.dir
+/home/nikola/orion/build/CMakeFiles/ide_indexing.dir
+/home/nikola/orion/build/CMakeFiles/edit_cache.dir
+/home/nikola/orion/build/CMakeFiles/rebuild_cache.dir
